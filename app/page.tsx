@@ -4,6 +4,7 @@ import Experience from "@/components/Experience";
 import Achievement from "@/components/Achievement";
 import SkillTags from "@/components/SkillTags";
 import SimpleFooter from "@/components/SimpleFooter";
+import CopyButton from "@/components/CopyButton";
 
 const achievements = [
   { title: "Achievement 1", description: "Description of achievement 1", year: "2023" },
@@ -124,6 +125,21 @@ export default function Home() {
           </div>
           <div className="mt-10 flex justify-center">
               <a href="/achievements" className="btn-outline">See more achievements</a>
+          </div>
+        </section>
+
+        {/* CONTACT */}
+        <section className="section" id="contact">
+          <h2>Contact</h2>
+          <div className="contact-card">
+            <div className="contact-bar">comms.sh</div>
+            <div className="contact-body">
+              <p>Feel free to reach out if you have any questions or opportunities!</p>
+              <div className="contact-email">
+                <span>example@example.com</span>
+                <CopyButton text="example@example.com" />
+              </div>
+            </div>
           </div>
         </section>
       </main>
