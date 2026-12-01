@@ -27,6 +27,7 @@ body {
   color: var(--text-main);
   margin: 0;
   padding: 0;
+  font-size: 14px;
 }
 
 /* AVATAR */
@@ -71,15 +72,14 @@ body {
 .nav-links {
   display: flex;
   gap: 40px;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
 }
+
 .nav-links a {
   color: var(--text-main);
   text-decoration: none;
-  font-size: 18px;
+  font-size: 15px;
 }
+
 .nav-links a:hover {
   text-decoration: underline;
 }
@@ -111,7 +111,7 @@ body {
 .hero-text h2 { 
   font-size: clamp(24px, 0.5vw, 48px); 
   font-family: var(--font-pixel), sans-serif; }
-.hero-text p  { font-size: clamp(16px, 1.4vw, 24px); }
+.hero-text p  { font-size: clamp(14px, 1.2vw, 20px); }
 
 .hero-image .ascii-slot {
   width: clamp(480px, 50vw, 900px);
@@ -220,7 +220,7 @@ body {
 }
 .about-text { flex: 1; max-width: 1200px; }
 .about-text h2 { font-size: clamp(36px, 4vw, 56px); margin-bottom: 12px; }
-.about-intro { font-weight: 600; margin-bottom: 16px; }
+.about-intro { font-weight: 400; margin-bottom: 16px; color: var(--text-cyan); }
 .about-text p { line-height: 1.7; margin-bottom: 14px; }
 
 /* MY PROJECTS SECTION */
@@ -331,11 +331,11 @@ body {
 
 .achievement-card p {
   color: var(--text-secondary);
-  font-size: 16px;
+  font-size: 14px;
 }
 
 .achievement-year {
-  font-size: 16px;
+  font-size: 13px;
   padding: 4px 12px;
   display: inline-block;
   border: 1px solid var(--text-cyan);
@@ -355,7 +355,7 @@ body {
   justify-content: space-between;
   gap: 24px;
   padding: 32px var(--page-padding);
-  font-size: 16px;
+  font-size: 14px;
 }
 
 .site-footer .social-links {

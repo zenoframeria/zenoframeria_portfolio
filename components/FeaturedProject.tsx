@@ -10,7 +10,6 @@ type Props = {
   reverse?: boolean;
 };
 
-// โปรเจกต์เด่น 1 ชิ้น: ข้อความซ้าย ภาพหน้าเว็บขวา
 export default function FeaturedProject({
   label = "Featured project",
   title = "StudyBuddy",
@@ -30,8 +29,8 @@ export default function FeaturedProject({
           <p className="text-base font-medium" style={{ color: accent }}>
             {label}
           </p>
-          <h3 className="mt-2 text-4xl font-semibold tracking-tight text-(--text-main) lg:text-5xl">{title}</h3>
-          <p className="mt-4 text-lg leading-relaxed text-(--text-secondary) lg:text-xl">{description}</p>
+          <h3 className="mt-2 text-2xl font-semibold tracking-tight text-(--text-main) lg:text-3xl">{title}</h3>
+          <p className="mt-4 text-base leading-relaxed text-(--text-secondary) lg:text-1base">{description}</p>
 
           <ul className="mt-6 flex flex-wrap gap-2">
             {tech.map((t) => (

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Press_Start_2P } from "next/font/google";
-import { Pixelify_Sans } from "next/font/google";
+import localFont from "next/font/local";
 
 const pixel = Press_Start_2P({ 
   subsets: ["latin"],
@@ -9,8 +9,8 @@ const pixel = Press_Start_2P({
   variable: "--font-pixel" //nickname
 });
 
-const pixelify = Pixelify_Sans({
-  subsets: ["latin"],
+const monocraft = localFont({
+  src: "./fonts/Monocraft.ttf",
   variable: "--font-body" //nickname
 });
 
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${pixel.variable} ${pixelify.variable}`}>
+    <html lang="en" className={`${pixel.variable} ${monocraft.variable}`}>
       <head>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
       </head>
