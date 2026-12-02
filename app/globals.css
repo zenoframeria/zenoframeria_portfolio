@@ -145,11 +145,87 @@ body {
 }
 .hero-text h1 { 
   font-size: clamp(32px, 3vw, 88px);
-  font-family: var(--font-pixel), sans-serif; }
+  font-family: var(--font-pixel), sans-serif; 
+}
+.hero-text .name {
+  font-family: var(--font-pixel), sans-serif;
+  color: var(--accent-primary);
+  text-shadow: 3px 3px 0px var(--shadow-color);
+}
 .hero-text h2 { 
-  font-size: clamp(24px, 0.5vw, 48px); 
-  font-family: var(--font-pixel), sans-serif; }
-.hero-text p  { font-size: clamp(14px, 1.2vw, 20px); }
+  font-size: clamp(13px, 0.5vw, 48px); 
+  font-family: var(--font-pixel), sans-serif;
+  color: var(--text-cyan);
+}
+.hero-text p  { 
+  font-size: clamp(13px, 1.2vw, 20px); 
+  color: var(--text-secondary);
+}
+.hero-text .glitch {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-pixel), sans-serif;
+}
+
+.hero-text .glitch::before {
+  color: var(--text-cyan);
+  clip-path: inset(0 0 55% 0);
+  animation: glitch 5s infinite steps(1);
+}
+.hero-text .glitch::after {
+  color: var(--accent-primary);
+  clip-path: inset(55% 0 0 0);
+  animation: glitch-2 5s infinite steps(1);
+}
+
+.hero-text .glitch::before,
+.hero-text .glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+@keyframes glitch {
+  0%, 93%, 99%, 100% {
+    opacity: 0;
+    transform: none;
+  }
+  94% {
+    opacity: 1;
+    transform: translate(-4px, 0px);
+  }
+  96% {
+    opacity: 1;
+    transform: translate(3px, 0px);
+  }
+  98% {
+    opacity: 1;
+    transform: translate(-2px, 0px);
+  }
+}
+@keyframes glitch-2 {
+  0%, 93%, 99%, 100% {
+    opacity: 0;
+    transform: none;
+  }
+  94% {
+    opacity: 1;
+    transform: translate(4px, 0px);
+  }
+  96% {
+    opacity: 1;
+    transform: translate(-3px, 0px);
+  }
+  98% {
+    opacity: 1;
+    transform: translate(2px, 0px);
+  }
+}
 
 .hero-image .ascii-slot {
   width: clamp(480px, 50vw, 900px);
@@ -165,12 +241,14 @@ body {
   font-size: 0.75rem;
   margin: 0;
 }
-
+.hero-fullname::before {
+  content: "> ";
+  color: var(--accent-primary);
+}
 .hero-fullname {
   font-size: 24px;
   font-weight: 400;
   margin: 4px 0 16px;
-  opacity: 0.8;
 }
 
 .hero-buttons {

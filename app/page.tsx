@@ -19,9 +19,13 @@ export default function Home() {
       <main>
         <section className="hero">
           <div className="hero-text">
-            <h1>Hey there, I'm Frame!</h1>
-            <h2 className="hero-fullname">Student Developer</h2>
-            <p>Exploring web development, AI, Cybersecurity & Quantum Tech</p>
+            <h1>
+              <span className="glitch" data-text="Hey there,">Hey there,</span>
+              <br />
+              <span className="glitch" data-text="I'm Frame!">I'm <span className="name">Frame!</span></span>
+            </h1>
+            <h2 className="hero-fullname">Developer x Physics Explorer</h2>
+            <p>Building with AI and web development. Wondering about modern physics.</p>
 
             <div className="hero-buttons">
               <a href="#projects" className="btn-primary">View My Projects</a>
